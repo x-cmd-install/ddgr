@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/jarun/ddgr/releases/135327197",
-  "assets_url": "https://api.github.com/repos/jarun/ddgr/releases/135327197/assets",
-  "upload_url": "https://uploads.github.com/repos/jarun/ddgr/releases/135327197/assets{?name,label}",
-  "html_url": "https://github.com/jarun/ddgr/releases/tag/v2.2",
-  "id": 135327197,
+  "url": "https://api.github.com/repos/jarun/ddgr/releases/496836915",
+  "assets_url": "https://api.github.com/repos/jarun/ddgr/releases/496836915/assets",
+  "upload_url": "https://uploads.github.com/repos/jarun/ddgr/releases/496836915/assets{?name,label}",
+  "html_url": "https://github.com/jarun/ddgr/releases/tag/v2.3",
+  "id": 496836915,
   "author": {
     "login": "jarun",
     "id": 5959286,
@@ -25,32 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOA70Ubc4IEO3d",
-  "tag_name": "v2.2",
+  "node_id": "RE_kwDOA70Ubc4dnSEz",
+  "tag_name": "v2.3",
   "target_commitish": "main",
-  "name": "ddgr v2.2",
+  "name": "ddgr v2.3",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2023-12-29T02:18:35Z",
-  "updated_at": "2023-12-29T02:40:19Z",
-  "published_at": "2023-12-29T02:24:33Z",
+  "created_at": "2026-12-25T02:07:01Z",
+  "updated_at": "2026-12-25T02:17:43Z",
+  "published_at": "2026-12-25T02:17:43Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/jarun/ddgr/tarball/v2.2",
-  "zipball_url": "https://api.github.com/repos/jarun/ddgr/zipball/v2.2",
-  "body": "- [x] Change User Agent (fixes #158)\r\n- [x] Discontinue Python 3.7 support (EOL)\r\n\r\n<p>\r\n<a href=\"https://github.com/sponsors/jarun\"><img src=\"https://img.shields.io/badge/sponsor-jarun-1eb0fc.svg\" alt=\"Sponsor\" /></a>\r\n</p>",
-  "reactions": {
-    "url": "https://api.github.com/repos/jarun/ddgr/releases/135327197/reactions",
-    "total_count": 13,
-    "+1": 10,
-    "-1": 0,
-    "laugh": 0,
-    "hooray": 3,
-    "confused": 0,
-    "heart": 0,
-    "rocket": 0,
-    "eyes": 0
-  }
+  "tarball_url": "https://api.github.com/repos/jarun/ddgr/tarball/v2.3",
+  "zipball_url": "https://api.github.com/repos/jarun/ddgr/zipball/v2.3",
+  "body": "- [x] Fix `--complete` crashing with a TypeError on a list context manager    \r\n- [x] Exit with code 1 on HTTP errors    \r\n- [x] Fix `--site` search syntax    \r\n- [x] Handle URLs containing Unicode characters    \r\n- [x] Add `--instant` to retrieve only an instant answer    \r\n- [x] Read search keywords from standard input when piped    \r\n- [x] Prefer `wl-copy` under Wayland; allow clipboard wrappers to write to stdout    \r\n- [x] Support Python 3.15; drop Python 3.10 and older\r\n\r\n<p>\r\n<a href=\"https://github.com/sponsors/jarun\"><img src=\"https://img.shields.io/badge/sponsor-jarun-1eb0fc.svg\" alt=\"Sponsor\" /></a>\r\n</p>"
 }
