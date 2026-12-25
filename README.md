@@ -14,11 +14,11 @@ x install ddgr
 
 ## Code insight
 
-Total: **2,215** lines of code across **9** files in the top 5 languages.
+Total: **2,270** lines of code across **10** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 1,933 | 234 | 328 | 4 |
+| Python | 1,988 | 238 | 344 | 5 |
 | Bash | 230 | 76 | 33 | 2 |
 | Fish | 29 | 6 | 3 | 1 |
 | Makefile | 22 | 0 | 5 | 1 |
@@ -41,27 +41,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v2.2` (2023-12-29)
-- **Last commit**: 2026-12-08
+- **Latest**: `v2.3` (2026-12-25)
+- **Last commit**: 2026-12-25
 
 ## Popularity
 
-- **Stars**: 3,593 · **Forks**: 168 · **Open issues**: 131 · **Contributors**: 30
+- **Stars**: 3,595 · **Forks**: 168 · **Open issues**: 131 · **Contributors**: 31
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 43 · **Open PRs**: 1 · **Closed issues**: 130 · **Open issues**: 1 · **Commits**: 352
+- **Releases**: 14 · **Merged PRs**: 44 · **Open PRs**: 0 · **Closed issues**: 131 · **Open issues**: 0 · **Commits**: 355
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 1 | 2 |
-| last60d | 2026-10-25 | 0 | 0 | 1 | 0 | 1 | 8 |
-| 90d | 2026-09-25 | 0 | 0 | 1 | 1 | 1 | 8 |
-| last180d | 2026-06-27 | 0 | 0 | 1 | 1 | 1 | 11 |
-| 360d | 2025-12-29 | 0 | 1 | 1 | 5 | 1 | 16 |
-| last720d | 2025-01-03 | 0 | 5 | 1 | 9 | 1 | 38 |
+| 30d | 2026-11-25 | 1 | 1 | 0 | 1 | 0 | 4 |
+| last60d | 2026-10-26 | 1 | 1 | 0 | 1 | 0 | 10 |
+| 90d | 2026-09-26 | 1 | 1 | 0 | 1 | 0 | 10 |
+| last180d | 2026-06-28 | 1 | 1 | 0 | 2 | 0 | 13 |
+| 360d | 2025-12-30 | 1 | 2 | 0 | 6 | 0 | 18 |
+| last720d | 2025-01-04 | 1 | 6 | 0 | 10 | 0 | 41 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for ddgr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:56:19Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:51:48Z._
