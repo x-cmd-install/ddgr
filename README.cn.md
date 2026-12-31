@@ -26,12 +26,12 @@ x install ddgr
 
 ## OpenSSF Scorecard 评分
 
-总评分: **2.8 / 10**
+总评分: **3.2 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 6/21 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Code-Review** (2/10) — Found 6/23 approved changesets -- score normalized to 2
 - **Token-Permissions** (-1/10) — No tokens found
 
 ## 源代码
@@ -56,12 +56,12 @@ x install ddgr
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-31 | 1 | 1 | 0 | 1 | 0 | 7 |
-| 90d | 2026-10-01 | 1 | 1 | 0 | 1 | 0 | 10 |
-| last180d | 2026-07-03 | 1 | 1 | 0 | 2 | 0 | 12 |
-| 360d | 2026-01-04 | 1 | 2 | 0 | 6 | 0 | 17 |
-| last720d | 2025-01-09 | 1 | 6 | 0 | 10 | 0 | 41 |
+| 30d | 2026-12-01 | 1 | 1 | 0 | 1 | 0 | 4 |
+| last60d | 2026-11-01 | 1 | 1 | 0 | 1 | 0 | 7 |
+| 90d | 2026-10-02 | 1 | 1 | 0 | 1 | 0 | 10 |
+| last180d | 2026-07-04 | 1 | 1 | 0 | 2 | 0 | 12 |
+| 360d | 2026-01-05 | 1 | 2 | 0 | 6 | 0 | 17 |
+| last720d | 2025-01-10 | 1 | 6 | 0 | 10 | 0 | 41 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ ddgr 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:08:10Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:07:31Z._

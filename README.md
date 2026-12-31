@@ -26,12 +26,12 @@ Total: **2,270** lines of code across **10** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **2.8 / 10**
+Overall score: **3.2 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 6/21 approved changesets -- score normalized to 2
-- **Packaging** (-1/10) — packaging workflow not detected
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Code-Review** (2/10) — Found 6/23 approved changesets -- score normalized to 2
 - **Token-Permissions** (-1/10) — No tokens found
 
 ## Source
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 1 | 0 | 1 | 0 | 4 |
-| last60d | 2026-10-31 | 1 | 1 | 0 | 1 | 0 | 7 |
-| 90d | 2026-10-01 | 1 | 1 | 0 | 1 | 0 | 10 |
-| last180d | 2026-07-03 | 1 | 1 | 0 | 2 | 0 | 12 |
-| 360d | 2026-01-04 | 1 | 2 | 0 | 6 | 0 | 17 |
-| last720d | 2025-01-09 | 1 | 6 | 0 | 10 | 0 | 41 |
+| 30d | 2026-12-01 | 1 | 1 | 0 | 1 | 0 | 4 |
+| last60d | 2026-11-01 | 1 | 1 | 0 | 1 | 0 | 7 |
+| 90d | 2026-10-02 | 1 | 1 | 0 | 1 | 0 | 10 |
+| last180d | 2026-07-04 | 1 | 1 | 0 | 2 | 0 | 12 |
+| 360d | 2026-01-05 | 1 | 2 | 0 | 6 | 0 | 17 |
+| last720d | 2025-01-10 | 1 | 6 | 0 | 10 | 0 | 41 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for ddgr lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:08:09Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:07:30Z._
